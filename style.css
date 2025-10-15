@@ -87,7 +87,7 @@ header a:hover {
 
 .showcase {
     min-height: 400px;
-    background-image: url(images/train.webp);
+    background-image: url(images/acme-background.jpg);
     text-align: center;
     color: White;
 }
@@ -102,7 +102,7 @@ header a:hover {
 .newsletter {
     padding: 15px;
     color: #000000;
-    background-color: hsl(29, 65%, 16%);
+    background-color: rgb(26, 36, 49);
 }
 .newsletter h1 {
     float: left;
